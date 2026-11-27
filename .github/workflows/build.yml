@@ -1,4 +1,3 @@
-
 name: Build Geode Android64
 
 on:
@@ -18,7 +17,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir project
-          unzip -q uuy_noclip_android64_project.zip -d project
+          unzip -q uuy_noclip_android64_project_fixed.zip -d project
           test -f project/mod.json
           test -f project/CMakeLists.txt
 
